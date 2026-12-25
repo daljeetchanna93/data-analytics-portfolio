@@ -1,0 +1,29 @@
+# raw Cricsheet download (re-downloadable, large)
+data/raw/*
+!data/raw/.gitkeep
+
+# processed tables (rebuilt by the scripts; small results/ files are committed)
+data/processed/*
+!data/processed/.gitkeep
+
+# intermediate files and databases
+data/interim/
+*.db
+*.db-journal
+
+# test outputs
+tests/_out/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Tableau autosaves
+*.twbr

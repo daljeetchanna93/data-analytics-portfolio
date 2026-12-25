@@ -1,0 +1,63 @@
+version,2.2.0
+info,balls_per_over,6
+info,team,Kings XI Punjab
+info,team,Delhi Daredevils
+info,gender,male
+info,season,2007/08
+info,date,2008/04/19
+info,event,Indian Premier League
+info,match_number,2
+info,venue,"Punjab Cricket Association Stadium, Mohali"
+info,city,Chandigarh
+info,toss_winner,Delhi Daredevils
+info,toss_decision,field
+info,player_of_match,DD Anchor
+info,umpire,Umpire One
+info,umpire,Umpire Two
+info,match_referee,Referee One
+info,winner,Delhi Daredevils
+info,winner_wickets,2
+info,player,Kings XI Punjab,KP Opener
+info,player,Kings XI Punjab,KP Anchor
+info,player,Kings XI Punjab,KP Hitter
+info,player,Kings XI Punjab,KP Keeper
+info,player,Kings XI Punjab,KP Allround
+info,player,Kings XI Punjab,KP Finisher
+info,player,Kings XI Punjab,KP Spinner
+info,player,Kings XI Punjab,KP Seamer
+info,player,Kings XI Punjab,KP Quick
+info,player,Kings XI Punjab,KP Leggie
+info,player,Kings XI Punjab,KP Yorker
+info,player,Delhi Daredevils,DD Opener
+info,player,Delhi Daredevils,DD Anchor
+info,player,Delhi Daredevils,DD Hitter
+info,player,Delhi Daredevils,DD Keeper
+info,player,Delhi Daredevils,DD Allround
+info,player,Delhi Daredevils,DD Finisher
+info,player,Delhi Daredevils,DD Spinner
+info,player,Delhi Daredevils,DD Seamer
+info,player,Delhi Daredevils,DD Quick
+info,player,Delhi Daredevils,DD Leggie
+info,player,Delhi Daredevils,DD Yorker
+info,registry,people,KP Opener,7fbcbccb
+info,registry,people,KP Anchor,0008a3bf
+info,registry,people,KP Hitter,d54fe7ac
+info,registry,people,KP Keeper,00862900
+info,registry,people,KP Allround,97f78e71
+info,registry,people,KP Finisher,89e91243
+info,registry,people,KP Spinner,0d01ccbf
+info,registry,people,KP Seamer,01cb0a32
+info,registry,people,KP Quick,f20c7aaa
+info,registry,people,KP Leggie,65fabaeb
+info,registry,people,KP Yorker,3815c2ac
+info,registry,people,DD Opener,fa85ebfa
+info,registry,people,DD Anchor,7665bed4
+info,registry,people,DD Hitter,9ff7a10d
+info,registry,people,DD Keeper,ac6b39ed
+info,registry,people,DD Allround,46072fbd
+info,registry,people,DD Finisher,f8d23ef3
+info,registry,people,DD Spinner,c03ab8ed
+info,registry,people,DD Seamer,bd031ac3
+info,registry,people,DD Quick,b4b66aa7
+info,registry,people,DD Leggie,dee026a6
+info,registry,people,DD Yorker,5c34fca4

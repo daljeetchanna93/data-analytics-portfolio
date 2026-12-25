@@ -1,0 +1,63 @@
+version,2.2.0
+info,balls_per_over,6
+info,team,Royal Challengers Bangalore
+info,team,Delhi Daredevils
+info,gender,male
+info,season,2007/08
+info,date,2008/04/22
+info,event,Indian Premier League
+info,match_number,5
+info,venue,M.Chinnaswamy Stadium
+info,city,Bangalore
+info,toss_winner,Royal Challengers Bangalore
+info,toss_decision,bat
+info,player_of_match,RCB Opener
+info,umpire,Umpire One
+info,umpire,Umpire Two
+info,match_referee,Referee One
+info,outcome,tie
+info,eliminator,Royal Challengers Bangalore
+info,player,Royal Challengers Bangalore,RCB Opener
+info,player,Royal Challengers Bangalore,RCB Anchor
+info,player,Royal Challengers Bangalore,RCB Hitter
+info,player,Royal Challengers Bangalore,RCB Keeper
+info,player,Royal Challengers Bangalore,RCB Allround
+info,player,Royal Challengers Bangalore,RCB Finisher
+info,player,Royal Challengers Bangalore,RCB Spinner
+info,player,Royal Challengers Bangalore,RCB Seamer
+info,player,Royal Challengers Bangalore,RCB Quick
+info,player,Royal Challengers Bangalore,RCB Leggie
+info,player,Royal Challengers Bangalore,RCB Yorker
+info,player,Delhi Daredevils,DD Opener
+info,player,Delhi Daredevils,DD Anchor
+info,player,Delhi Daredevils,DD Hitter
+info,player,Delhi Daredevils,DD Keeper
+info,player,Delhi Daredevils,DD Allround
+info,player,Delhi Daredevils,DD Finisher
+info,player,Delhi Daredevils,DD Spinner
+info,player,Delhi Daredevils,DD Seamer
+info,player,Delhi Daredevils,DD Quick
+info,player,Delhi Daredevils,DD Leggie
+info,player,Delhi Daredevils,DD Yorker
+info,registry,people,RCB Opener,0eb2b1ab
+info,registry,people,RCB Anchor,ee74d56a
+info,registry,people,RCB Hitter,a7403209
+info,registry,people,RCB Keeper,371ffc3c
+info,registry,people,RCB Allround,5ff61208
+info,registry,people,RCB Finisher,3d083d98
+info,registry,people,RCB Spinner,71ed6b19
+info,registry,people,RCB Seamer,92d5a03b
+info,registry,people,RCB Quick,fc64dbec
+info,registry,people,RCB Leggie,c902c254
+info,registry,people,RCB Yorker,c06a2439
+info,registry,people,DD Opener,fa85ebfa
+info,registry,people,DD Anchor,7665bed4
+info,registry,people,DD Hitter,9ff7a10d
+info,registry,people,DD Keeper,ac6b39ed
+info,registry,people,DD Allround,46072fbd
+info,registry,people,DD Finisher,f8d23ef3
+info,registry,people,DD Spinner,c03ab8ed
+info,registry,people,DD Seamer,bd031ac3
+info,registry,people,DD Quick,b4b66aa7
+info,registry,people,DD Leggie,dee026a6
+info,registry,people,DD Yorker,5c34fca4

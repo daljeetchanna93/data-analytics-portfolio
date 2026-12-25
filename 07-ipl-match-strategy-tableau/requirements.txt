@@ -1,0 +1,2 @@
+# Python 3.9+ ; sqlite3 and csv are in the standard library
+pandas>=2.0
